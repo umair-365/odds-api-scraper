@@ -1,0 +1,19 @@
+ODDS_API_KEY=odds-api-key
+
+AWS_ACCESS_KEY_ID=access_id
+AWS_SECRET_ACCESS_KEY=access_key
+AWS_REGION=eu-central-1
+SNS_TOPIC_ARN=sns_topic_arn
+SQS_QUEUE_URL=queue_url
+
+# redis configurations to save data for transload service
+REDIS_SERVICE_BUS_HOST=redis_host
+REDIS_SERVICE_BUS_PORT=redis_port
+REDIS_SERVICE_BUS_USERNAME=default
+REDIS_SERVICE_BUS_PASSWORD=redis_password
+
+# redis configuartions to fetch catalogue configurations
+REDIS_CONFIG_HOST=redis_host
+REDIS_CONFIG_PORT=redis_port
+REDIS_CONFIG_USERNAME=default
+REDIS_CONFIG_PASSWORD=redis_password
